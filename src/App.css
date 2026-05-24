@@ -1,0 +1,43 @@
+.container{
+  display: flex;
+  justify-content: space-evenly;
+  border: 2px;
+  width: 140px;
+  height: 110px;
+  flex-wrap: wrap;
+  padding: 5px;
+}
+input{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 15px;
+  margin: 2px;
+  color: white;
+  background-color:black;
+  border-width: 0.01PX;
+  border-color: blanchedalmond;
+}
+body{
+  background-color: bisque;
+}
+input:hover{
+  transform: scale(1.2);
+  background-color:RED;
+  color: darkblue;
+}
+.display{
+  background-color: black;
+  color: white;
+  width: 135px;
+}
+#eval-btn{
+  background-color: darkred;
+}
+#oper-btn{
+  background-color: rgb(235, 99, 99);
+}
+#clear-btn{
+  background-color: blueviolet;
+}
